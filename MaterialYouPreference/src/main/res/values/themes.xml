@@ -1,0 +1,92 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="MYP" />
+
+    <style name="MYP.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="dialogCornerRadius">28dp</item>
+        <item name="android:colorBackground">?attr/colorSurfaceContainer</item>
+    </style>
+
+    <style name="MYP.Category">
+        <item name="android:textColor">?colorAccent</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingLeft">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingRight">24dp</item>
+        <item name="android:layout_marginTop">17dp</item>
+        <item name="android:paddingTop">6.3dp</item>
+        <item name="android:paddingBottom">6.3dp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:letterSpacing" tools:targetApi="21">0.00714286</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="MYP.Preference">
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingLeft">24dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:paddingRight">8dp</item>
+        <item name="android:paddingTop">14.5dp</item>
+        <item name="android:paddingBottom">14.5dp</item>
+    </style>
+
+    <style name="MYP.PreferenceHeaderSwitch">
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingRight">16dp</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+    </style>
+
+    <style name="MYP.PreferenceHeaderSwitchContent">
+        <item name="android:background">@drawable/header_switch_background</item>
+        <item name="android:foreground">@drawable/header_switch_ripple</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingLeft">20dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:paddingRight">8dp</item>
+        <item name="android:paddingTop">15dp</item>
+        <item name="android:paddingBottom">15dp</item>
+    </style>
+
+    <style name="MYP.PreferenceIcon">
+        <item name="android:tint">?colorOnSurface</item>
+        <item name="android:layout_marginEnd">24dp</item>
+        <item name="android:layout_marginRight">24dp</item>
+        <item name="android:padding">0dp</item>
+    </style>
+
+    <style name="MYP.PreferenceSummary">
+        <item name="android:tint">?colorOnSurface</item>
+        <item name="android:layout_gravity">fill</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:letterSpacing" tools:targetApi="21">0</item>
+    </style>
+
+    <style name="MYP.PreferenceTitle">
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+        <item name="android:textSize">21.63sp</item>
+        <item name="android:letterSpacing" tools:targetApi="21">0</item>
+    </style>
+
+    <style name="MYP.PreferenceSwitch">
+        <item name="track">@drawable/switch_track</item>
+        <item name="android:thumb">@drawable/switch_thumb</item>
+        <item name="trackTint">@color/switch_track_color</item>
+        <item name="thumbTint">@color/switch_thumb_color</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingLeft">24dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:paddingRight">8dp</item>
+        <item name="android:paddingTop">14.5dp</item>
+        <item name="android:paddingBottom">14.5dp</item>
+        <item name="android:layout_marginEnd">8dp</item>
+        <item name="android:layout_marginRight">8dp</item>
+    </style>
+
+    <style name="MYP.PreferenceSwitch.Header">
+        <item name="android:layout_marginEnd">5dp</item>
+        <item name="android:layout_marginRight">5dp</item>
+    </style>
+</resources>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="allowDividerAbove" format="boolean" />
+    <attr name="allowDividerBelow" format="boolean" />
+    <attr name="showDivider" format="boolean" />
+
+    <declare-styleable name="Material3Preference">
+        <attr name="allowDividerAbove" />
+        <attr name="allowDividerBelow" />
+        <attr name="showDivider" />
+    </declare-styleable>
+
+    <declare-styleable name="Material3Category">
+        <attr name="allowDividerAbove" />
+        <attr name="allowDividerBelow" />
+        <attr name="showDivider" />
+    </declare-styleable>
+
+    <declare-styleable name="Material3EditTextPreference">
+        <attr name="allowDividerAbove" />
+        <attr name="allowDividerBelow" />
+        <attr name="showDivider" />
+    </declare-styleable>
+
+    <declare-styleable name="Material3HeaderSwitchPreference">
+        <attr name="allowDividerAbove" />
+        <attr name="allowDividerBelow" />
+        <attr name="showDivider" />
+    </declare-styleable>
+
+    <declare-styleable name="Material3ListPreference">
+        <attr name="allowDividerAbove" />
+        <attr name="allowDividerBelow" />
+        <attr name="showDivider" />
+    </declare-styleable>
+
+    <declare-styleable name="Material3MultiSelectListPreference">
+        <attr name="allowDividerAbove" />
+        <attr name="allowDividerBelow" />
+        <attr name="showDivider" />
+    </declare-styleable>
+
+    <declare-styleable name="Material3SwitchPreference">
+        <attr name="allowDividerAbove" />
+        <attr name="allowDividerBelow" />
+        <attr name="showDivider" />
+    </declare-styleable>
+</resources>
