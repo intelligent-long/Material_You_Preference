@@ -31,10 +31,10 @@
     </style>
 
     <style name="MYP.PreferenceHeaderSwitch">
-        <item name="android:paddingStart">16dp</item>
-        <item name="android:paddingLeft">16dp</item>
-        <item name="android:paddingEnd">16dp</item>
-        <item name="android:paddingRight">16dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingLeft">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingRight">24dp</item>
         <item name="android:paddingTop">16dp</item>
         <item name="android:paddingBottom">16dp</item>
     </style>
@@ -42,8 +42,8 @@
     <style name="MYP.PreferenceHeaderSwitchContent">
         <item name="android:background">@drawable/header_switch_background</item>
         <item name="android:foreground">@drawable/header_switch_ripple</item>
-        <item name="android:paddingStart">20dp</item>
-        <item name="android:paddingLeft">20dp</item>
+        <item name="android:paddingStart">21dp</item>
+        <item name="android:paddingLeft">21dp</item>
         <item name="android:paddingEnd">8dp</item>
         <item name="android:paddingRight">8dp</item>
         <item name="android:paddingTop">15dp</item>
