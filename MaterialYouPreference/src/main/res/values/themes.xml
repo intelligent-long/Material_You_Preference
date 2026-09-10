@@ -7,7 +7,7 @@
     </style>
 
     <style name="MYP.Category">
-        <item name="android:textColor">?colorAccent</item>
+        <item name="android:textColor">?attr/colorAccent</item>
         <item name="android:paddingStart">24dp</item>
         <item name="android:paddingLeft">24dp</item>
         <item name="android:paddingEnd">24dp</item>
@@ -51,14 +51,13 @@
     </style>
 
     <style name="MYP.PreferenceIcon">
-        <item name="android:tint">?colorOnSurface</item>
+        <item name="android:tint">?attr/colorOnSurface</item>
         <item name="android:layout_marginEnd">24dp</item>
         <item name="android:layout_marginRight">24dp</item>
         <item name="android:padding">0dp</item>
     </style>
 
     <style name="MYP.PreferenceSummary">
-        <item name="android:tint">?colorOnSurface</item>
         <item name="android:layout_gravity">fill</item>
         <item name="android:textSize">14sp</item>
         <item name="android:letterSpacing" tools:targetApi="21">0</item>
