@@ -58,6 +58,7 @@
     </style>
 
     <style name="MYP.PreferenceSummary">
+        <item name="android:tint">?attr/colorOnSurface</item>
         <item name="android:layout_gravity">fill</item>
         <item name="android:textSize">14sp</item>
         <item name="android:letterSpacing" tools:targetApi="21">0</item>
